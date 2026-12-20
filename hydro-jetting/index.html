@@ -47,6 +47,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -144,15 +149,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div>
 <div class="pagehero"><img alt="Hydro jetting equipment mounted in a service truck" height="750" loading="lazy" src="/assets/img/photos/hydro-jetting-equipment-truck.webp" width="1000"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-d2" aria-labelledby="leadsmart-intake-d2-title">
 <h2 id="leadsmart-intake-d2-title">Hydro jetting and drain descaling</h2>
 <p>Tell us what the line carries, whether it has been jetted before and whether recent inspection showed grease, roots or hard buildup. Water jetting can clear some deposits; an older pipe with scale may need a different method. Mention if the line serves a commercial kitchen or other shared space so access and work hours can be checked.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Has this line clogged more than once?</strong><p class="body-dispatch-text">Tell us what was tried last time and whether more than one fixture backs up.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Signs You Need It</div><h2 class="h2-sub">When Snaking Is Not Enough</h2>
 <p class="mb-16 text-ink">Most calls for hydro jetting start as a call about something else. A homeowner mentions the line was already snaked once or twice this year, or that a company tried to clear it but the cable got stuck partway through. Some describe recurring backups that clear temporarily, then return within a few weeks at the same spot.</p>

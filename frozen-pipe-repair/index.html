@@ -47,6 +47,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -144,15 +149,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div>
 <div class="pagehero"><img alt="Frozen pipe being safely thawed" height="750" loading="lazy" src="/assets/img/photos/frozen-pipe-thawing.webp" width="1000"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-e1" aria-labelledby="leadsmart-intake-e1-title">
 <h2 id="leadsmart-intake-e1-title">Frozen pipes and emergency water shutoff</h2>
 <p>Tell the dispatcher whether a pipe burst, water is still flowing or you need help with the emergency water shutoff. If a line stopped flowing during a freeze, mention it when asking about frozen pipe repair; a split may only become visible as the pipe thaws.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Before We Arrive</div><h2 class="h2-sub">What to Do If You Suspect a Frozen Pipe</h2>
 <div class="checklist">

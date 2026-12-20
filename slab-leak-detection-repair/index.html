@@ -47,6 +47,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -144,15 +149,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div>
 <div class="pagehero"><img alt="Electronic equipment used to detect a slab leak" height="750" loading="lazy" src="/assets/img/photos/slab-leak-detection-equipment.webp" width="1000"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-l0" aria-labelledby="leadsmart-intake-l0-title">
 <h2 id="leadsmart-intake-l0-title">Slab leak detection and urgent repair</h2>
 <p>Call about slab leak detection, a known slab leak repair, or an emergency leak that is still spreading. Mention a warm patch underfoot, a sudden high water bill or a growing damp spot. Finding the line and choosing how to repair or reroute it are separate steps.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Suspect a leak under the floor?</strong><p class="body-dispatch-text">Describe the damp spot, warm patch or sound you noticed and when it started.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Signs You Might Have One</div><h2 class="h2-sub">What a Slab Leak Actually Feels Like</h2>
 <p class="mb-16 text-ink">Most homeowners do not call us asking for a slab leak repair by name. They call because a section of flooring feels warm for no reason, or because the water bill jumped and nothing in the home explains it. Some describe a damp or musty patch on the carpet near an interior wall, or a faint sound of running water when every fixture in the house is off.</p>

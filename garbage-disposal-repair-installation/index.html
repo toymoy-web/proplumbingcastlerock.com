@@ -47,6 +47,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -144,16 +149,18 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div>
 <div class="pagehero"><img alt="Garbage disposal unit installed under a kitchen sink" height="750" loading="lazy" src="/assets/img/photos/garbage-disposal-under-sink.webp" width="1000"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-g0" aria-labelledby="leadsmart-intake-g0-title">
 <h2 id="leadsmart-intake-g0-title">Garbage disposal troubleshooting and removal</h2>
 <p>If the disposal hums, jams, leaks, smells bad or will not turn on, say which symptom came first. Mention if sink water also backs up, since a drain clog can look like a disposal fault. For repair, installation, replacement or removal, describe what is under the sink without reaching into the unit.</p>
 <p>InSinkErator and Moen are examples of disposal brands. Give the brand if the label is visible and tell us whether the sink backs up while the disposal is off. That can help distinguish the disposal from the drain.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Disposal stuck or leaking?</strong><p class="body-dispatch-text">Tell us if it hums, leaks or backs up while the motor is off.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Signs You Need a Repair</div><h2 class="h2-sub">Common Disposal Issues</h2>
 <div class="boxgrid">
